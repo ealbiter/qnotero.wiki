@@ -7,4 +7,4 @@ Freely available under the [GNU GPL 3](http://www.gnu.org/copyleft/gpl.html).
 + Installation
 + Use
 + Report issues
-+ Changelog
++ [Changelog](https://github.com/ealbiter/qnotero/wiki/Changelog)
