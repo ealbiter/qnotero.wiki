@@ -6,6 +6,9 @@ Download the latest setup file directly from GitHub:
 - <https://github.com/ealbiter/qnotero/releases>
 
 ### Snap store (Linux distributions)
+
+[![qnotero](https://snapcraft.io//qnotero/badge.svg)](https://snapcraft.io/qnotero)
+
 Qnotero can be directly installed from the [Snap store](https://snapcraft.io/qnotero), using your favorite GUI, like [Discover](https://userbase.kde.org/Discover), [Ubuntu snap store](https://snapcraft.io/snap-store), [Bauh](https://github.com/vinifmor/bauh), among others. Alternatively, you can install it from the command line using:
 
 ```
@@ -22,7 +25,7 @@ In Arch Linux and its derivatives, users can install Qnotero from AUR using yay,
       yay -S qnotero
 ```
 
-### mac OS
+### macOS
 macOS users can download the compressed bundle, uncompress it and copy to the application folder.
 
 ### Other operating systems
