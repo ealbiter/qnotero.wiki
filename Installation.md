@@ -11,7 +11,7 @@ Qnotero can be directly installed from the [Snap store](https://snapcraft.io/qno
 ```
 sudo snap install qnotero
 ```
-***Note:*** Due to the current limitations of the snap implementation, some times Qnotero has to be installed in development mode. However, this is only necessary ***if you installed Zotero from the Snap store***. To do so, run the following command:
+***Note:*** Due to the current limitations of the snap implementation, some times, Qnotero has to be installed in development mode. However, this is only necessary ***if you installed Zotero from the Snap store***. To do so, run the following command:
 ```
 sudo snap install qnotero --devmode
 ```
@@ -26,7 +26,8 @@ In Arch Linux and its derivatives, users can install Qnotero from AUR using yay,
 macOS users can download the compressed bundle, uncompress it and copy to the application folder.
 
 ### Other operating systems
-For other operating systems, you can (try to) install Qnotero from the source code. Follow these instructions to do so:
+You can (try to) install Qnotero from the source code. Follow these instructions to do so:
 1. Install python. The minimum version required is 3.3.
 2. Install the dependencies needed by Qnotero, using the corresponding package manager of your distribution, or using `pip`: setuptools, pyqt5.
+3. Uncompress the source code and navigate to the folder where it was uncompressed.
 3. Run the install script `sudo python3 setup.py install`.
