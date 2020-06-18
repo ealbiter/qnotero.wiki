@@ -4,7 +4,7 @@ Qnotero provides lightning-quick access to your Zotero references. Zotero is an 
 Freely available under the [GNU GPL 3](http://www.gnu.org/copyleft/gpl.html).
 
 ### Contents
-+ Installation
++ [Installation](https://github.com/ealbiter/qnotero/wiki/Installation)
 + Use
-+ Report issues
++ [Report issues](https://github.com/ealbiter/qnotero/issues)
 + [Changelog](https://github.com/ealbiter/qnotero/wiki/Changelog)
