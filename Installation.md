@@ -20,7 +20,7 @@ sudo snap install qnotero --devmode
 ```
 
 ### Arch Linux
-In Arch Linux and its derivatives, users can install Qnotero from AUR using yay, or other AUR helper:
+In Arch Linux and its derivatives, you can install Qnotero from AUR using yay, or other AUR helper:
 ```
       yay -S qnotero
 ```
