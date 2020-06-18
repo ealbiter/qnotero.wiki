@@ -1,6 +1,12 @@
+### Latest
++ The format of the images changed to PNG
++ Distutils is no longer used. It changed to setuptools.
+
+
 ### Version 2.2.0
 New:
 + Open a file selection dialog when an item has two or more file attachments.
++ Added support for snap package creation.
 
 Changes:
 + Retrieve abstract only when the option is activated in the preference window.
