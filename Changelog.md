@@ -3,17 +3,17 @@ New
 + Added support for snap package creation.
 + Contextual menu on the search results, with options to copy some entry's information.
 + Retracted papers are ignored and not parsed from the Zotero database.
-+ Editors are now properly identified and added as such. This addition allows searching for editors in the Zotero database.
 
 Changes:
 + The format of the images changed to PNG
 + Setuptools replaced distutils as setup framework
 + The Main window is no longer hidden when the mouse is lost. This change is needed for the correct implementation of the new contextual menu.
-
++ Use several title fields to set the publication name
 
 Bugfixes:
-+ All the search terms are now properly matched.
++ All the search terms are now correctly matched.
 + Improved logic for parsing Zotero database: items marked as attachments are ignored since they are not bibliographic references.
++ Editors are now correctly identified and added as such. This change allows searching for editors in the Zotero database.
 + Other fixes
 
 ## Version 2.2.0
@@ -32,3 +32,35 @@ Changes:
 Bugfixes:
 + A running instance of Qnotero is activated when a new one starts.
 + Missing DLL added to the Windows setup file.
+
+## Version 2.1.1
+Bugfixes:
+- Fix application hang up when closed using cmd+q shortcut (macOS)
+- Properly restore bool settings from the saved configuration (macOS)
+
+## Version 2.1.0
+Changes
+- The color scheme of the application is now based on QT application styles, which are OS-dependent.
+- Dark and light icon themes were added.
+- Improved automatic detection of the Zotero database.
+- Now is necessary a double click f the item attachment or URL.
+- Optionally, show abstract in the main window.
+- The application icon is not shown in the Dock. (macOS).
+- Frameless window (macOS).
+
+Bug fixes
+- The years are shown correctly.
+- The current window position is shown in the preferences window.
+
+## Version 2.0.1
+New: 
+- Added support to open epub, HTML, and DjVu files.
+- Added support for item search using DOI and editor.
+- macOS and Windows bundles are now available.
+- Open item URL if file attachment does not exist.
+
+Bugfixes:
+- Fixed several problems in macOS
+
+## Version 2.0.0
++ Compatibility with Zotero 5
