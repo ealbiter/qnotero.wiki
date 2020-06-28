@@ -1,10 +1,10 @@
-## Version 2.3.0(pre)
+## Version 2.3.0
 New:
 + Added support for snap package creation.
 + Contextual menu on the search results, with options to copy some entry's information.
 + Retracted papers are ignored and not parsed from the Zotero database.
 + Searches are now performed in the abstract. The new to tag to search in this field is "abs:".
-+ The text in the results widget now supports [Zotero HTML tags](https://www.zotero.org/support/kb/rich_text_bibliography) .
++ The text in the results widget now supports [Zotero HTML tags](https://www.zotero.org/support/kb/rich_text_bibliography).
 
 Changes:
 + The format of the images changed to PNG.
