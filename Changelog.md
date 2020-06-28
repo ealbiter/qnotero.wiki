@@ -15,7 +15,7 @@ Changes:
 Bugfixes:
 + All the search terms are now correctly matched.
 + Improved logic for parsing Zotero database: items marked as attachments are ignored since they are not bibliographic references.
-+ Editors are now correctly identified and added as such. This change allows searching for editors in the Zotero database.
++ Editors are now correctly identified and added as such. This change allows searching for editors in the Zotero database using the search tag "editor:".
 + Other fixes.
 
 ## Version 2.2.0
