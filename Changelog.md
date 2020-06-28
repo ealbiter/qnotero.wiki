@@ -1,20 +1,22 @@
-## Version 2.2.1(pre)
-New
+## Version 2.3.0(pre)
+New:
 + Added support for snap package creation.
 + Contextual menu on the search results, with options to copy some entry's information.
 + Retracted papers are ignored and not parsed from the Zotero database.
++ Searches are now performed in the abstract. The new to tag to search in this field is "abs:".
++ The text in the results widget now supports [Zotero HTML tags](https://www.zotero.org/support/kb/rich_text_bibliography) .
 
 Changes:
-+ The format of the images changed to PNG
-+ Setuptools replaced distutils as setup framework
++ The format of the images changed to PNG.
++ Setuptools replaced distutils as setup framework.
 + The Main window is no longer hidden when the mouse is lost. This change is needed for the correct implementation of the new contextual menu.
-+ Use several title fields to set the publication name
++ Use several title fields to set the publication name.
 
 Bugfixes:
 + All the search terms are now correctly matched.
 + Improved logic for parsing Zotero database: items marked as attachments are ignored since they are not bibliographic references.
 + Editors are now correctly identified and added as such. This change allows searching for editors in the Zotero database.
-+ Other fixes
++ Other fixes.
 
 ## Version 2.2.0
 New:
@@ -60,7 +62,7 @@ New:
 - Open item URL if file attachment does not exist.
 
 Bugfixes:
-- Fixed several problems in macOS
+- Fixed several problems in macOS.
 
 ## Version 2.0.0
-+ Compatibility with Zotero 5
++ Compatibility with Zotero 5.
