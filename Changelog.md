@@ -1,3 +1,7 @@
+## Version 2.3.1
+Bugfixes:
++ Crash fixed under python 3.10
+
 ## Version 2.3.0
 New:
 + Added support for snap package creation.
